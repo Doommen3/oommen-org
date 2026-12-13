@@ -44,15 +44,7 @@
         </div>
       </div>
 
-      <p class="summary">Data engineer and technical consultant with experience in medical device testing, campaign analytics and software development. Built a public platform covering 6.4 million campaign finance receipts, modeled voter turnout for a local campaign and developed an iPhone fitness app with an Apple Watch companion. Former newsroom editor with training in econometrics and computational statistics.</p>
-
-      <!-- PROOF -->
-      <ul class="proof">
-        <li><span class="num">6.4M</span><span class="label">Illinois campaign receipts in Follow The Money Illinois, a public platform</span></li>
-        <li><span class="num">0.875</span><span class="label">holdout ROC AUC on a calibrated voter turnout model</span></li>
-        <li><span class="num">100+</span><span class="label">U.S. hospitals using a UV-C system released under final QA sign-off</span></li>
-        <li><span class="num">30 min</span><span class="label">to prepare a patient day, down from two full days, after consolidating 10 systems</span></li>
-      </ul>
+      <p class="summary">Data engineer and technical consultant with experience in campaign data, field operations, medical device testing and software development. Built <a href="#ftm">a public platform covering 6.4 million campaign finance receipts</a>, <a href="#local-campaign">modeled voter turnout and managed canvassing logistics for a local campaign</a>, and developed <a href="#fitness-app">an iPhone fitness app with an Apple Watch companion</a>. Former <a href="#northern-star">newsroom editor</a> with training in econometrics and computational statistics.</p>
 
       <nav class="page-nav" aria-label="On this page">
         <ul>
@@ -166,7 +158,7 @@
             <p class="org"><strong>A local campaign</strong> · Voter modeling, public records analysis and canvassing logistics.</p>
           </div>
           <ul>
-            <li>Scored the campaign’s voter file for turnout and assigned each voter to one of four mobilization and persuasion groups. Trained a LightGBM ensemble across 18 random seeds, applied isotonic calibration against a past election’s turnout and checked for data leakage and differences in model performance across groups. Holdout ROC AUC reached 0.875.</li>
+            <li>Scored the campaign’s voter file for turnout and assigned each voter to one of four mobilization and persuasion groups. Trained a LightGBM ensemble across 18 random seeds, applied isotonic calibration against a past election’s turnout and checked for data leakage and differences in model performance across groups. <strong>Holdout ROC AUC reached 0.875.</strong></li>
             <li>Built a canvassing tool that groups addresses with DBSCAN and K-means, estimates the doors a canvasser can cover in a shift and optimizes routes using OR-Tools and 2-opt. Exported MiniVAN walklists and GeoJSON, wrote 150+ unit tests and documented the workflow.</li>
           </ul>
           <details class="more">
@@ -187,7 +179,7 @@
             <p class="org"><strong>A multi-location medical practice</strong> · Sole technical resource for the practice.</p>
           </div>
           <ul>
-            <li>Consolidated 10 systems for scheduling, patient check-in and daily reporting using Power Apps, Dataverse, VBA and Power Query. Cut preparation for a patient day from two full days to 30 minutes.</li>
+            <li>Consolidated 10 systems for scheduling, patient check-in and daily reporting using Power Apps, Dataverse, VBA and Power Query. <strong>Cut preparation for a patient day from two full days to 30 minutes.</strong></li>
             <li>Converted wide clinical data into relational tables and integrated the practice-management software’s API to retrieve live practice data.</li>
           </ul>
         </div>
@@ -228,7 +220,7 @@
             <p class="org"><strong>Unify One Solutions</strong> · Returned in 2019 at the owner’s request as a medical-device client approached regulatory review. Elmhurst, IL.</p>
           </div>
           <ul>
-            <li>Held final QA sign-off for production releases of the client’s Android-controlled UV-C disinfection system, used in 100+ U.S. hospitals. Tested the mobile app, web portal and migration from local to cloud storage.</li>
+            <li>Held final QA sign-off for production releases of the client’s Android-controlled UV-C disinfection system, <strong>used in 100+ U.S. hospitals</strong>. Tested the mobile app, web portal and migration from local to cloud storage.</li>
             <li>Designed manual and automated regression tests. Scripted tests identified 127 user interface defects, and the team resolved 15+ critical bugs before release.</li>
           </ul>
           <details class="more">
@@ -269,7 +261,7 @@
         <article class="card project" id="ftm">
           <p class="meta">Public platform</p>
           <h3>Follow The Money Illinois</h3>
-          <p class="desc">Built a public platform with 6.4 million Illinois campaign receipts, 530,000+ D2 totals and 1.3 million rows of donor analytics. Integrated federal filings and tracked outside spending in state and Chicago school board races by election cycle.</p>
+          <p class="desc">Built a public platform with <strong>6.4 million Illinois campaign receipts</strong>, 530,000+ D2 totals and 1.3 million rows of donor analytics. Integrated federal filings and tracked outside spending in state and Chicago school board races by election cycle.</p>
           <p class="stack">Python, Flask, SQLite, Playwright, OpenFEC API</p>
         </article>
         <article class="card project" id="scanner-alerts">

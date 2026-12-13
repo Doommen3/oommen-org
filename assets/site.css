@@ -141,21 +141,9 @@ strong { font-weight: 600; color: var(--ink); }
   cursor: pointer;
 }
 .btn:hover { background: var(--text); }
-.summary { max-width: 800px; font-size: 19px; line-height: 1.6; text-wrap: pretty; }
+.summary { max-width: 920px; font-family: var(--serif); font-weight: 500; font-size: clamp(22px, 2.4vw, 28px); line-height: 1.4; color: var(--ink); text-wrap: pretty; }
+.summary a { text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .strong-link { font-weight: 600; }
-
-/* ---------- PROOF ---------- */
-.proof {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
-  gap: 24px 32px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-.proof li { border-top: 2px solid var(--ink); padding-top: 14px; display: flex; flex-direction: column; gap: 6px; }
-.proof .num { font-family: var(--serif); font-size: 44px; line-height: 1; font-weight: 600; color: var(--ink); }
-.proof .label { font-size: 14px; line-height: 1.45; color: var(--muted); }
 
 /* ---------- PAGE NAV ---------- */
 .page-nav { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 4px 0; }
@@ -370,9 +358,6 @@ strong { font-weight: 600; color: var(--ink); }
   .tagline { font-size: 12pt; }
   .contact a { min-height: 0; }
   .summary { font-size: 10.5pt; }
-  .proof { grid-template-columns: repeat(4, 1fr); gap: 10pt; }
-  .proof .num { font-size: 18pt; }
-  .proof .label { font-size: 8.5pt; }
   .section-head { padding-top: 6pt; break-after: avoid; }
   .section-head h2 { font-size: 14pt; }
   h3, h4, .role, .row .when, .meta { break-after: avoid; }
