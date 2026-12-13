@@ -6,6 +6,8 @@
   <title>CV · Devin Oommen</title>
   <meta name="description" content="CV of Devin Oommen: data engineering, applied statistics and technical consulting.">
   <link rel="canonical" href="https://oommen.org/cv/">
+  <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
@@ -18,219 +20,407 @@
         <li><a href="/cv/" aria-current="page">CV</a></li>
         <li><a href="/journalism/">Journalism</a></li>
         <li><a href="https://devinoommen.substack.com">Writing ↗</a></li>
+        <li><a href="mailto:devin@oommen.org">Email</a></li>
       </ul>
     </div>
   </nav>
 
-  <main class="cv">
-    <div class="wrap">
+  <main class="wrap page cv">
 
-      <!-- CV HEAD -->
-      <header class="cv-head">
-        <h1>Devin Oommen</h1>
-        <p class="tagline">Data Engineering, Applied Statistics &amp; Technical Consulting</p>
-        <p class="contact"><a href="mailto:devin@oommen.org">devin@oommen.org</a> · <a href="https://github.com/doommen3">github.com/doommen3</a> · <a href="https://devinoommen.com/">devinoommen.com</a></p>
-        <p class="summary">Data engineer and technical consultant with experience in medical device testing, campaign analytics and software development. Built a public platform covering 6.4 million campaign finance receipts, modeled voter turnout for a local campaign and developed an iPhone fitness app with an Apple Watch companion. Former newsroom editor with training in econometrics and computational statistics.</p>
-      </header>
+    <!-- PAGE HEAD -->
+    <header class="page-head">
+      <div class="head-row">
+        <div class="head-title">
+          <h1>Devin Oommen</h1>
+          <p class="tagline">Data Engineering, Applied Statistics &amp; Technical Consulting</p>
+        </div>
+        <div class="head-side">
+          <ul class="contact">
+            <li><a href="mailto:devin@oommen.org">devin@oommen.org</a></li>
+            <li><a href="https://github.com/doommen3">github.com/doommen3</a></li>
+            <li><a href="https://devinoommen.com/">devinoommen.com</a></li>
+          </ul>
+          <button class="btn" type="button" onclick="window.print()"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M4.5 7 8 10.5 11.5 7M2.5 13.5h11"/></svg>Save as PDF</button>
+        </div>
+      </div>
 
-      <!-- SKILLS -->
-      <section>
+      <p class="summary">Data engineer and technical consultant with experience in medical device testing, campaign analytics and software development. Built a public platform covering 6.4 million campaign finance receipts, modeled voter turnout for a local campaign and developed an iPhone fitness app with an Apple Watch companion. Former newsroom editor with training in econometrics and computational statistics.</p>
+
+      <!-- PROOF -->
+      <ul class="proof">
+        <li><span class="num">6.4M</span><span class="label">Illinois campaign receipts in Follow The Money Illinois, a public platform</span></li>
+        <li><span class="num">0.875</span><span class="label">holdout ROC AUC on a calibrated voter turnout model</span></li>
+        <li><span class="num">100+</span><span class="label">U.S. hospitals using a UV-C system released under final QA sign-off</span></li>
+        <li><span class="num">30 min</span><span class="label">to prepare a patient day, down from two full days, after consolidating 10 systems</span></li>
+      </ul>
+
+      <nav class="page-nav" aria-label="On this page">
+        <ul>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#journalism">Journalism</a></li>
+          <li><a href="#education">Education and awards</a></li>
+          <li><a href="#leadership">Leadership</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="section-head">
         <h2>Technical skills</h2>
-        <dl class="skills">
-          <dt>Languages</dt><dd>Python, R, SQL, Swift, JavaScript, HTML/CSS, VBA, Bash</dd>
-          <dt>Data engineering</dt><dd>PostgreSQL, SQLite, pandas, Polars, NumPy, Playwright, Selenium, BeautifulSoup, pdfplumber, data validation, record linkage, ETL, API integration, geocoding, OR-Tools, OSRM</dd>
-          <dt>Statistics and ML</dt><dd>SciPy, scikit-learn, LightGBM, XGBoost, regression, instrumental variables (2SLS), Bayesian estimation, maximum likelihood, Monte Carlo simulation, bootstrapping, probability calibration, fairness audits, experimental design</dd>
-          <dt>Analysis and reporting</dt><dd>R tidyverse, sf, ggplot2, Leaflet, Shiny, Tableau, Quarto, LaTeX, Jupyter, D3.js</dd>
-          <dt>Applications</dt><dd>SwiftUI, HealthKit, Apple Foundation Models, Flask, FastAPI, React, Astro, Power Apps, Dataverse, Power Query, Google Apps Script, WhisperX, FFmpeg, LLM APIs</dd>
-          <dt>Development and QA</dt><dd>Git/GitHub, AI-assisted development, AWS EC2, Azure VMs, Jira, TestFlight, regression testing, device provisioning, hardware and software diagnostics, regulatory documentation</dd>
-          <dt>Civic data</dt><dd>VAN, VoteBuilder, MiniVAN, Illinois voter file, ISBE and FEC filings, Legistar, Granicus, FOIA</dd>
-        </dl>
-      </section>
+        <p class="aside">Each group points to the work where it was used</p>
+      </div>
+      <div class="chips">
+        <h3>Languages</h3>
+        <ul>
+          <li>Python</li><li>R</li><li>SQL</li><li>Swift</li><li>JavaScript</li><li>HTML/CSS</li><li>VBA</li><li>Bash</li>
+        </ul>
+      </div>
+      <div class="grid">
+        <div class="card skill">
+          <h3>Data engineering</h3>
+          <p class="tools">PostgreSQL, SQLite, pandas, Polars, NumPy, Playwright, Selenium, BeautifulSoup, pdfplumber, data validation, record linkage, ETL, API integration, geocoding, OR-Tools, OSRM</p>
+          <div class="seen-in"><p>Seen in</p><ul><li><a href="#ftm">Follow The Money Illinois</a></li><li><a href="#local-campaign">Canvassing and routing tool</a></li><li><a href="#crime-map">Monthly Crime-Log ETL Pipeline</a></li></ul></div>
+        </div>
+        <div class="card skill">
+          <h3>Statistics and ML</h3>
+          <p class="tools">SciPy, scikit-learn, LightGBM, XGBoost, regression, instrumental variables (2SLS), Bayesian estimation, maximum likelihood, Monte Carlo simulation, bootstrapping, probability calibration, fairness audits, experimental design</p>
+          <div class="seen-in"><p>Seen in</p><ul><li><a href="#local-campaign">Voter turnout model</a></li><li><a href="#fitness-app">Strength estimates in the fitness app</a></li><li><a href="#capstone">Honors capstone on electrification</a></li></ul></div>
+        </div>
+        <div class="card skill">
+          <h3>Analysis and reporting</h3>
+          <p class="tools">R tidyverse, sf, ggplot2, Leaflet, Shiny, Tableau, Quarto, LaTeX, Jupyter, D3.js</p>
+          <div class="seen-in"><p>Seen in</p><ul><li><a href="#niu-research">Honors capstone maps</a></li><li><a href="#northern-star">Newsroom maps and data stories</a></li><li><a href="#bill-stats">Legislative Bill Stats</a></li></ul></div>
+        </div>
+        <div class="card skill">
+          <h3>Applications</h3>
+          <p class="tools">SwiftUI, HealthKit, Apple Foundation Models, Flask, FastAPI, React, Astro, Power Apps, Dataverse, Power Query, Google Apps Script, WhisperX, FFmpeg, LLM APIs</p>
+          <div class="seen-in"><p>Seen in</p><ul><li><a href="#fitness-app">Fitness and Nutrition App</a></li><li><a href="#founder">Offline inventory app</a></li><li><a href="#medical-practice">Medical practice systems</a></li></ul></div>
+        </div>
+        <div class="card skill">
+          <h3>Development and QA</h3>
+          <p class="tools">Git/GitHub, AI-assisted development, AWS EC2, Azure VMs, Jira, TestFlight, regression testing, device provisioning, hardware and software diagnostics, regulatory documentation</p>
+          <div class="seen-in"><p>Seen in</p><ul><li><a href="#unify-one">UV-C device QA at Unify One</a></li><li><a href="#fitness-app">Fitness app TestFlight beta</a></li></ul></div>
+        </div>
+        <div class="card skill">
+          <h3>Civic data</h3>
+          <p class="tools">VAN, VoteBuilder, MiniVAN, Illinois voter file, ISBE and FEC filings, Legistar, Granicus, FOIA</p>
+          <div class="seen-in"><p>Seen in</p><ul><li><a href="#field-organizer">Field organizing</a></li><li><a href="#local-campaign">Public meeting records pipeline</a></li><li><a href="#northern-star">FOIA reporting</a></li></ul></div>
+        </div>
+      </div>
+    </section>
 
-      <!-- INDEPENDENT PROJECT -->
-      <section>
-        <h2>Independent software project</h2>
-        <article class="entry">
-          <div class="entry-head"><h3>Fitness and Nutrition App for iPhone and Apple Watch</h3><span class="when">Jul 2026 – Present</span></div>
-          <p class="sub">Private TestFlight beta. Swift, SwiftUI, HealthKit, Apple Foundation Models, FastAPI and PostgreSQL.</p>
+    <!-- EXPERIENCE -->
+    <section class="section section--rows" id="experience">
+      <div class="section-head">
+        <h2>Professional experience</h2>
+      </div>
+
+      <article class="row" id="founder">
+        <p class="when">2026 – Present</p>
+        <div class="body">
+          <div class="role">
+            <h3>Founder &amp; Principal Consultant</h3>
+            <p class="org"><strong>Oommen &amp; Company</strong> · Software, data systems and operations consulting for small businesses and campaigns. Illinois.</p>
+          </div>
+          <ul>
+            <li>Deployed a mobile inventory app for a multi-location specialty coffee roaster. Staff can count stock offline and sync counts to the ordering sheet. Implemented weekly rollover and duplicate protection in Google Apps Script and a dashboard in React.</li>
+            <li>Designed and launched a site for Bladed Barbers in Schaumburg using Astro. Published prices, hours, profiles and a booking link. Configured DNS through Porkbun for a client-owned domain and free hosting. <a href="https://www.bladedbarbers.com/">www.bladedbarbers.com</a></li>
+          </ul>
+          <details class="more">
+            <summary>5 more from this role</summary>
+            <ul>
+              <li>Advise the owners weekly on local search, Google Business Profile, directory listings and social media.</li>
+              <li>Automated email management for three business accounts with consent checks, unsubscribe safeguards, an audit log and 40+ unit tests.</li>
+              <li>Converted 16 operating procedures into a searchable web manual, an 88-page PDF and an offline edition using a single Python and JSON workflow.</li>
+              <li>Used WhisperX to transcribe meetings locally and a language model to extract decisions and tasks for Notion.</li>
+              <li>Released a free chatbot for local candidates that retrieves answers from each campaign’s own documents.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="row" id="field-organizer">
+        <p class="when">Sep – Nov 2026</p>
+        <div class="body">
+          <div class="role">
+            <h3>Field Organizer</h3>
+            <p class="org"><strong>Statewide re-election campaign</strong> · Illinois.</p>
+          </div>
+          <ul>
+            <li>Conducted approximately 1,000 voter conversations over two months of door-to-door canvassing. Logged contacts in VAN and MiniVAN and submitted daily field reports to the regional director.</li>
+            <li>Worked shared turf with an allied local campaign through get-out-the-vote efforts and Election Day.</li>
+            <li>Represented the campaign at political events and campaign launches and appeared in campaign videos.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row" id="local-campaign">
+        <p class="when">Mar – Jul 2026</p>
+        <div class="body">
+          <div class="role">
+            <h3>Data Director &amp; Field Manager</h3>
+            <p class="org"><strong>A local campaign</strong> · Voter modeling, public records analysis and canvassing logistics.</p>
+          </div>
+          <ul>
+            <li>Scored the campaign’s voter file for turnout and assigned each voter to one of four mobilization and persuasion groups. Trained a LightGBM ensemble across 18 random seeds, applied isotonic calibration against a past election’s turnout and checked for data leakage and differences in model performance across groups. Holdout ROC AUC reached 0.875.</li>
+            <li>Built a canvassing tool that groups addresses with DBSCAN and K-means, estimates the doors a canvasser can cover in a shift and optimizes routes using OR-Tools and 2-opt. Exported MiniVAN walklists and GeoJSON, wrote 150+ unit tests and documented the workflow.</li>
+          </ul>
+          <details class="more">
+            <summary>2 more from this role</summary>
+            <ul>
+              <li>Built a 10-stage pipeline for Legistar and Granicus records from 39+ public meetings. Transcribed video by speaker and validated structured data on votes, vendors and spending. Used a language-model API to let staff query meeting records and budgets in plain English.</li>
+              <li>Mapped 38,000+ donors to districts in a macOS app with saved outreach lists and CSV export. Combined parcel data, voter geocoding and an OpenStreetMap walking network to estimate walkability.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+
+      <article class="row" id="medical-practice">
+        <p class="when">Sep – Dec 2025</p>
+        <div class="body">
+          <div class="role">
+            <h3>Operations Systems Engineer</h3>
+            <p class="org"><strong>A multi-location medical practice</strong> · Sole technical resource for the practice.</p>
+          </div>
+          <ul>
+            <li>Consolidated 10 systems for scheduling, patient check-in and daily reporting using Power Apps, Dataverse, VBA and Power Query. Cut preparation for a patient day from two full days to 30 minutes.</li>
+            <li>Converted wide clinical data into relational tables and integrated the practice-management software’s API to retrieve live practice data.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row" id="niu-research">
+        <p class="when">2024 – 2025</p>
+        <div class="body">
+          <div class="role">
+            <h3>Political Science Research</h3>
+            <p class="org"><strong>Northern Illinois University</strong> · Honors research and election data analysis. DeKalb, IL.</p>
+          </div>
+          <ul>
+            <li>Merged 9 SHRUG files and analyzed 484,630 villages for an honors capstone on electrification in India. Fit log-linear models with centered covariates and interaction terms in R, checked heteroskedasticity and multicollinearity with Breusch–Pagan and White tests and variance inflation factors while developing the models, and mapped results with sf and ggplot2.</li>
+            <li>Developed a Python parser for presidential election returns from the U.S. House Clerk’s election statistics for a political science professor’s research on electoral competition. Handled page breaks and continuation headings to extract more than 2,000 rows covering six elections, 50 states and DC.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row" id="board-campaign">
+        <p class="when">Dec 2022 – May 2023</p>
+        <div class="body">
+          <div class="role">
+            <h3>Data Analyst</h3>
+            <p class="org"><strong>A community college board campaign</strong> · Municipal election analysis and voter outreach planning.</p>
+          </div>
+          <ul>
+            <li>Used R and the Illinois voter file to identify residents in 50+ precincts who voted in at least two of the three previous municipal elections. Delivered field recommendations for a campaign that won with 40,000+ votes.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="row" id="unify-one">
+        <p class="when">May 2015 – Aug 2016<br>Aug 2019 – May 2020</p>
+        <div class="body">
+          <div class="role">
+            <h3>QA Engineer &amp; Technical Consultant</h3>
+            <p class="org"><strong>Unify One Solutions</strong> · Returned in 2019 at the owner’s request as a medical-device client approached regulatory review. Elmhurst, IL.</p>
+          </div>
+          <ul>
+            <li>Held final QA sign-off for production releases of the client’s Android-controlled UV-C disinfection system, used in 100+ U.S. hospitals. Tested the mobile app, web portal and migration from local to cloud storage.</li>
+            <li>Designed manual and automated regression tests. Scripted tests identified 127 user interface defects, and the team resolved 15+ critical bugs before release.</li>
+          </ul>
+          <details class="more">
+            <summary>9 more from this role</summary>
+            <ul>
+              <li>Investigated a field failure that neither QA nor the developers could reproduce. Connected test leads to the circuit board, captured device messages on a laptop and helped the software and hardware teams resolve the defect.</li>
+              <li>Analyzed application logs, issued diagnostic commands to the sensor subsystem and specified logging changes that made previously untraceable faults diagnosable.</li>
+              <li>Managed the Jira board, documented defects and presented sprint plans to the client. Coordinated support across time zones with developers in Belarus and Poland and mediated issues between developers, management and clients.</li>
+              <li>Configured AWS EC2 instances and Azure virtual machines for development teams. Provided tier 1 through 3 technical support to field representatives and end users working across time zones.</li>
+              <li>Built a custom Android operating system image with the device control app installed. Provisioned tablets for hospital deployment.</li>
+              <li>Supported U.S. and EU regulatory submissions with test and operating documentation. Wrote a white paper on QA methods and test coverage for the FDA De Novo process.</li>
+              <li>Imported and validated product data for an industrial supplier’s e-commerce portal, tested the site through launch and presented results to the client. Built Python and BeautifulSoup scrapers for internal data collection.</li>
+              <li>Identified 200+ defects before an enterprise release and conducted final safety tests before submission to a consumer product testing organization.</li>
+              <li>Tested a local salon’s website and served as the primary point of contact for the client.</li>
+            </ul>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section-head">
+        <h2>Selected projects</h2>
+      </div>
+      <div class="grid">
+        <article class="card project project--wide" id="fitness-app">
+          <p class="meta">Independent software project · Jul 2026 – Present</p>
+          <h3>Fitness and Nutrition App for iPhone and Apple Watch</h3>
           <ul>
             <li>Built offline workout logging, personal records, exercise history and multiweek training plans. Added photo import for existing plans and on-device AI to create and edit plans on supported iPhones.</li>
             <li>Integrated Apple Watch workout tracking and HealthKit calorie budgets. Designed the FastAPI and PostgreSQL service to use derived scores for social competition while keeping raw health data on the device.</li>
             <li>Implemented a Bayesian model in Swift to estimate strength from prior sets. The model reports prediction intervals and withholds personalized estimates when the history is too sparse or uncertainty is too high.</li>
             <li>Built a backtest to compare strength predictions against later workouts and baseline estimates. Added metrics for absolute error, interval coverage and the frequency of withheld predictions.</li>
           </ul>
+          <p class="stack">Private TestFlight beta. Swift, SwiftUI, HealthKit, Apple Foundation Models, FastAPI and PostgreSQL.</p>
         </article>
-      </section>
-
-      <!-- EXPERIENCE -->
-      <section>
-        <h2>Professional experience</h2>
-
-        <article class="entry">
-          <div class="entry-head"><h3>Founder &amp; Principal Consultant — Oommen &amp; Company</h3><span class="when">2026 – Present</span></div>
-          <p class="sub">Software, data systems and operations consulting for small businesses and campaigns. Illinois.</p>
-          <ul>
-            <li>Deployed a mobile inventory app for a multi-location specialty coffee roaster. Staff can count stock offline and sync counts to the ordering sheet. Implemented weekly rollover and duplicate protection in Google Apps Script and a dashboard in React.</li>
-            <li>Designed and launched a site for Bladed Barbers in Schaumburg using Astro. Published prices, hours, profiles and a booking link. Configured DNS through Porkbun for a client-owned domain and free hosting. <a href="https://www.bladedbarbers.com/">www.bladedbarbers.com</a></li>
-            <li>Advise the owners weekly on local search, Google Business Profile, directory listings and social media.</li>
-            <li>Automated email management for three business accounts with consent checks, unsubscribe safeguards, an audit log and 40+ unit tests.</li>
-            <li>Converted 16 operating procedures into a searchable web manual, an 88-page PDF and an offline edition using a single Python and JSON workflow.</li>
-            <li>Used WhisperX to transcribe meetings locally and a language model to extract decisions and tasks for Notion.</li>
-            <li>Released a free chatbot for local candidates that retrieves answers from each campaign’s own documents.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head"><h3>Field Organizer — Statewide re-election campaign</h3><span class="when">Sep – Nov 2026</span></div>
-          <p class="sub">Illinois.</p>
-          <ul>
-            <li>Conducted approximately 1,000 voter conversations over two months of door-to-door canvassing. Logged contacts in VAN and MiniVAN and submitted daily field reports to the regional director.</li>
-            <li>Worked shared turf with an allied local campaign through get-out-the-vote efforts and Election Day.</li>
-            <li>Represented the campaign at political events and campaign launches and appeared in campaign videos.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head"><h3>Data Director &amp; Field Manager — A local campaign</h3></div>
-          <p class="sub">Voter modeling, public records analysis and canvassing logistics.</p>
-          <ul>
-            <li>Scored the campaign’s voter file for turnout and assigned each voter to one of four mobilization and persuasion groups. Trained a LightGBM ensemble across 18 random seeds, applied isotonic calibration against a past election’s turnout and checked for data leakage and differences in model performance across groups. Holdout ROC AUC reached 0.875.</li>
-            <li>Built a canvassing tool that groups addresses with DBSCAN and K-means, estimates the doors a canvasser can cover in a shift and optimizes routes using OR-Tools and 2-opt. Exported MiniVAN walklists and GeoJSON, wrote 150+ unit tests and documented the workflow.</li>
-            <li>Built a 10-stage pipeline for Legistar and Granicus records from 39+ public meetings. Transcribed video by speaker and validated structured data on votes, vendors and spending. Used a language-model API to let staff query meeting records and budgets in plain English.</li>
-            <li>Mapped 38,000+ donors to districts in a macOS app with saved outreach lists and CSV export. Combined parcel data, voter geocoding and an OpenStreetMap walking network to estimate walkability.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head"><h3>Operations Systems Engineer — A multi-location medical practice</h3><span class="when">Sep – Dec 2025</span></div>
-          <p class="sub">Sole technical resource for the practice.</p>
-          <ul>
-            <li>Consolidated 10 systems for scheduling, patient check-in and daily reporting using Power Apps, Dataverse, VBA and Power Query. Cut preparation for a patient day from two full days to 30 minutes.</li>
-            <li>Converted wide clinical data into relational tables and integrated the practice-management software’s API to retrieve live practice data.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head"><h3>Political Science Research — Northern Illinois University</h3><span class="when">2024 – 2025</span></div>
-          <p class="sub">Honors research and election data analysis. DeKalb, IL.</p>
-          <ul>
-            <li>Merged 9 SHRUG files and analyzed 484,630 villages for an honors capstone on electrification in India. Fit log-linear models with centered covariates and interaction terms in R, checked heteroskedasticity and multicollinearity with Breusch–Pagan and White tests and variance inflation factors while developing the models, and mapped results with sf and ggplot2.</li>
-            <li>Developed a Python parser for presidential election returns from the U.S. House Clerk’s election statistics for a political science professor’s research on electoral competition. Handled page breaks and continuation headings to extract more than 2,000 rows covering six elections, 50 states and DC.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head"><h3>Data Analyst — A community college board campaign</h3><span class="when">Dec 2022 – May 2023</span></div>
-          <p class="sub">Municipal election analysis and voter outreach planning.</p>
-          <ul>
-            <li>Used R and the Illinois voter file to identify residents in 50+ precincts who voted in at least two of the three previous municipal elections. Delivered field recommendations for a campaign that won with 40,000+ votes.</li>
-          </ul>
-        </article>
-
-        <article class="entry">
-          <div class="entry-head"><h3>QA Engineer &amp; Technical Consultant — Unify One Solutions</h3><span class="when">May 2015 – Aug 2016, Aug 2019 – May 2020</span></div>
-          <p class="sub">Returned in 2019 at the owner’s request as a medical-device client approached regulatory review. Elmhurst, IL.</p>
-          <ul>
-            <li>Held final QA sign-off for production releases of the client’s Android-controlled UV-C disinfection system, used in 100+ U.S. hospitals. Tested the mobile app, web portal and migration from local to cloud storage.</li>
-            <li>Designed manual and automated regression tests. Scripted tests identified 127 user interface defects, and the team resolved 15+ critical bugs before release.</li>
-            <li>Investigated a field failure that neither QA nor the developers could reproduce. Connected test leads to the circuit board, captured device messages on a laptop and helped the software and hardware teams resolve the defect.</li>
-            <li>Analyzed application logs, issued diagnostic commands to the sensor subsystem and specified logging changes that made previously untraceable faults diagnosable.</li>
-            <li>Managed the Jira board, documented defects and presented sprint plans to the client. Coordinated support across time zones with developers in Belarus and Poland and mediated issues between developers, management and clients.</li>
-            <li>Configured AWS EC2 instances and Azure virtual machines for development teams. Provided tier 1 through 3 technical support to field representatives and end users working across time zones.</li>
-            <li>Built a custom Android operating system image with the device control app installed. Provisioned tablets for hospital deployment.</li>
-            <li>Supported U.S. and EU regulatory submissions with test and operating documentation. Wrote a white paper on QA methods and test coverage for the FDA De Novo process.</li>
-            <li>Imported and validated product data for an industrial supplier’s e-commerce portal, tested the site through launch and presented results to the client. Built Python and BeautifulSoup scrapers for internal data collection.</li>
-            <li>Identified 200+ defects before an enterprise release and conducted final safety tests before submission to a consumer product testing organization.</li>
-            <li>Tested a local salon’s website and served as the primary point of contact for the client.</li>
-          </ul>
-        </article>
-      </section>
-
-      <!-- PROJECTS -->
-      <section>
-        <h2>Selected projects</h2>
-        <article class="entry">
+        <article class="card project" id="ftm">
+          <p class="meta">Public platform</p>
           <h3>Follow The Money Illinois</h3>
-          <p class="sub">Python, Flask, SQLite, Playwright, OpenFEC API</p>
-          <p>Built a public platform with 6.4 million Illinois campaign receipts, 530,000+ D2 totals and 1.3 million rows of donor analytics. Integrated federal filings and tracked outside spending in state and Chicago school board races by election cycle.</p>
+          <p class="desc">Built a public platform with 6.4 million Illinois campaign receipts, 530,000+ D2 totals and 1.3 million rows of donor analytics. Integrated federal filings and tracked outside spending in state and Chicago school board races by election cycle.</p>
+          <p class="stack">Python, Flask, SQLite, Playwright, OpenFEC API</p>
         </article>
-        <article class="entry">
+        <article class="card project" id="scanner-alerts">
+          <p class="meta">macOS app</p>
           <h3>DeKalb Scanner Alerts</h3>
-          <p class="sub">Python, faster-whisper, FFmpeg, WebRTC VAD, FastAPI, WebSockets, asyncio, aiosqlite, RapidFuzz</p>
-          <p>Built an asynchronous macOS app that transcribes live scanner audio, detects keywords with exact and fuzzy matching, and sends alerts by email, Slack or a live dashboard.</p>
+          <p class="desc">Built an asynchronous macOS app that transcribes live scanner audio, detects keywords with exact and fuzzy matching, and sends alerts by email, Slack or a live dashboard.</p>
+          <p class="stack">Python, faster-whisper, FFmpeg, WebRTC VAD, FastAPI, WebSockets, asyncio, aiosqlite, RapidFuzz</p>
         </article>
-        <article class="entry">
+        <article class="card project" id="bill-stats">
+          <p class="meta">Dashboard</p>
           <h3><a href="https://congress-bill-stats.onrender.com/">Legislative Bill Stats</a></h3>
-          <p class="sub">Python, FastAPI, SQLite, JavaScript, Chart.js, D3.js</p>
-          <p>Built a searchable dashboard of U.S. Congress and Illinois General Assembly bills with CSV exports and interactive network diagrams.</p>
+          <p class="desc">Built a searchable dashboard of U.S. Congress and Illinois General Assembly bills with CSV exports and interactive network diagrams.</p>
+          <p class="stack">Python, FastAPI, SQLite, JavaScript, Chart.js, D3.js</p>
         </article>
-        <article class="entry">
-          <h3><a href="https://northernstar.info/121584/news/northern-star-launches-niu-pd-crime-map/">Monthly Crime-Log ETL Pipeline — Northern Star</a></h3>
-          <p class="sub">Python, R Shiny, Leaflet, Google Maps API</p>
-          <p>Parsed 250 NIU police log PDFs, standardized incident data and geocoded locations for an interactive map embedded in monthly crime reporting.</p>
+        <article class="card project" id="crime-map">
+          <p class="meta">Northern Star</p>
+          <h3><a href="https://northernstar.info/121584/news/northern-star-launches-niu-pd-crime-map/">Monthly Crime-Log ETL Pipeline</a></h3>
+          <p class="desc">Parsed 250 NIU police log PDFs, standardized incident data and geocoded locations for an interactive map embedded in monthly crime reporting.</p>
+          <p class="stack">Python, R Shiny, Leaflet, Google Maps API</p>
         </article>
-        <article class="entry">
+        <article class="card project" id="research-data">
+          <p class="meta">Research support</p>
           <h3>Other research data projects</h3>
-          <p class="sub">Python, Selenium, BeautifulSoup, pdfplumber, pandas</p>
-          <p>Collected data from documents and spreadsheets for four other research projects.</p>
+          <p class="desc">Collected data from documents and spreadsheets for four other research projects.</p>
+          <p class="stack">Python, Selenium, BeautifulSoup, pdfplumber, pandas</p>
         </article>
-      </section>
+      </div>
+    </section>
 
-      <!-- RESEARCH -->
-      <section>
+    <!-- RESEARCH -->
+    <section class="section" id="research">
+      <div class="section-head">
         <h2>Research &amp; presentations</h2>
-        <article class="entry">
+      </div>
+      <div class="grid grid--wide">
+        <article class="paper" id="capstone">
+          <p class="meta">NIU honors capstone, December 2024</p>
           <h3><a href="https://huskiecommons.lib.niu.edu/studentengagement-honorscapstones/1536/">Determinants and Consequences of Electrification in India: A Cross Sectional Analysis of Socioeconomic Inequities</a></h3>
-          <p class="sub">NIU honors capstone, December 2024. R, sf, stargazer, Quarto and LaTeX.</p>
           <p>Analyzed household electrification and per capita consumption across 484,630 Indian villages. Accepted for presentation at the 2025 Midwest Political Science Association conference.</p>
+          <p class="stack">R, sf, stargazer, Quarto and LaTeX.</p>
         </article>
-        <article class="entry">
-          <div class="entry-head"><h3><a href="https://dc.cod.edu/srs/2023/schedule/28/">Data Privacy and Data Regulations as a Function of Hegemonic Power</a></h3><span class="when">2023</span></div>
+        <article class="paper">
+          <p class="meta">2023</p>
+          <h3><a href="https://dc.cod.edu/srs/2023/schedule/28/">Data Privacy and Data Regulations as a Function of Hegemonic Power</a></h3>
           <p>Examined how data regulations affect international power relations. Presented at the College of DuPage Library Research Symposium.</p>
         </article>
-        <article class="entry">
-          <div class="entry-head"><h3><a href="https://dc.cod.edu/srs/2023/schedule/15/">Do Voters in Community College Board of Trustees Elections Vote Along Party Lines?</a></h3><span class="when">2023</span></div>
+        <article class="paper">
+          <p class="meta">2023</p>
+          <h3><a href="https://dc.cod.edu/srs/2023/schedule/15/">Do Voters in Community College Board of Trustees Elections Vote Along Party Lines?</a></h3>
           <p>Analyzed historical community college board elections for an honors project in statistical programming. Presented at the College of DuPage Library Research Symposium.</p>
         </article>
-        <article class="entry">
-          <div class="entry-head"><h3><a href="https://dc.cod.edu/srs/2021/schedule/9/">Income, Colleges, Universities and Political Engagement</a></h3><span class="when">2021</span></div>
+        <article class="paper">
+          <p class="meta">2021</p>
+          <h3><a href="https://dc.cod.edu/srs/2021/schedule/9/">Income, Colleges, Universities and Political Engagement</a></h3>
           <p>Studied links between local demographics and political engagement. Received Honorable Mention at the College of DuPage Library Research Symposium.</p>
         </article>
-      </section>
+      </div>
+    </section>
 
-      <!-- JOURNALISM -->
-      <section>
+    <!-- JOURNALISM -->
+    <section class="section section--rows" id="journalism">
+      <div class="section-head">
         <h2>Journalism &amp; communications</h2>
-        <article class="entry">
-          <div class="entry-head"><h3>Freelance Reporter &amp; Photojournalist — Shaw Local News Network</h3><span class="when">Jul 2025 – Mar 2026</span></div>
+        <a class="aside-link" href="/journalism/">Read selected stories</a>
+      </div>
+      <article class="row row--compact">
+        <p class="when">Jul 2025 – Mar 2026</p>
+        <div class="body">
+          <h3>Freelance Reporter &amp; Photojournalist — Shaw Local News Network</h3>
           <p class="sub">Daily Chronicle, My Suburban Life — DeKalb &amp; DuPage counties. DeKalb, IL.</p>
-          <ul>
-            <li>Reported and photographed about 15 stories on immigration enforcement, public safety and housing policy. Combined labor market data from the St. Louis Fed, BLS and Georgetown with local interviews for a front-page story on recent graduates struggling to find work.</li>
-          </ul>
-        </article>
-        <article class="entry">
-          <div class="entry-head"><h3>News Editor / Reporter — Northern Star (NIU)</h3><span class="when">Aug 2023 – May 2025</span></div>
+          <p>Reported and photographed about 15 stories on immigration enforcement, public safety and housing policy. Combined labor market data from the St. Louis Fed, BLS and Georgetown with local interviews for a front-page story on recent graduates struggling to find work.</p>
+        </div>
+      </article>
+      <article class="row row--compact" id="northern-star">
+        <p class="when">Aug 2023 – May 2025</p>
+        <div class="body">
+          <h3>News Editor / Reporter — Northern Star (NIU)</h3>
           <p class="sub">Promoted from reporter to senior reporter and news editor. Published 76 stories and 37,000+ words. DeKalb, IL.</p>
-          <ul>
-            <li>Directed 10+ reporters covering city government, the university, courts, elections and immigration. The desk produced 135 stories and 59,000+ words in a semester when the site reached a record 1 million views.</li>
-            <li>Average daily page views grew 155% in four months, and monthly unique users reached 46,000.</li>
-            <li>Published interactive maps and analysis of enrollment, demographics, grades and local crime.</li>
-            <li>Reviewed 1,000+ pages of records for an investigation into apartment fire code violations. Used FOIA to break news of a delay in a $400 million Kraft Heinz project a month before other outlets.</li>
-          </ul>
-        </article>
-        <article class="entry">
-          <div class="entry-head"><h3>Staff Writer — The Courier, College of DuPage</h3><span class="when">Aug 2021 – May 2023</span></div>
+          <p>Directed 10+ reporters covering city government, the university, courts, elections and immigration. The desk produced 135 stories and 59,000+ words in a semester when the site reached a record 1 million views. Average daily page views grew 155% in four months, and monthly unique users reached 46,000. Published interactive maps and analysis of enrollment, demographics, grades and local crime. Reviewed 1,000+ pages of records for an investigation into apartment fire code violations. Used FOIA to break news of a delay in a $400 million Kraft Heinz project a month before other outlets.</p>
+        </div>
+      </article>
+      <article class="row row--compact">
+        <p class="when">Aug 2021 – May 2023</p>
+        <div class="body">
+          <h3>Staff Writer — The Courier, College of DuPage</h3>
           <p class="sub">Board governance, tuition policy, and institutional accountability. Glen Ellyn, IL.</p>
-          <ul>
-            <li>Covered board governance, tuition policy and campus events, maintained the newspaper website and co-designed an award-winning student demographics graphic. Won ICCJA Reporter of the Year in 2023.</li>
-          </ul>
+          <p>Covered board governance, tuition policy and campus events, maintained the newspaper website and co-designed an award-winning student demographics graphic. Won ICCJA Reporter of the Year in 2023.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- EDUCATION AND AWARDS -->
+    <div class="split" id="education">
+      <section class="section">
+        <div class="section-head">
+          <h2>Education</h2>
+        </div>
+        <article class="edu">
+          <p class="meta">May 2025 · DeKalb, IL</p>
+          <h3>B.S. Political Science (Honors) — Northern Illinois University</h3>
+          <p>Associate University Honors · Mortar Board Honor Society.</p>
+          <p>Quantitative coursework included Computational Methods in Statistics, Econometrics and Lab, Rational Decision Making, Political Analysis and Discrete Mathematics. Applied R and Python to maximum likelihood estimation, Monte Carlo simulation, bootstrapping, kernel density estimation and parallel computing. Studied instrumental variables, robust standard errors, Bayesian inference and experimental design.</p>
+        </article>
+        <article class="edu">
+          <p class="meta">May 2023 · Glen Ellyn, IL</p>
+          <h3>A.A. Liberal Arts (Honors) — College of DuPage</h3>
+          <p>Python Proficiency Coding Certificate with Honors (Dec 2022).</p>
+          <p>Coursework included advanced Python, programming logic, information systems and statistics for the social and behavioral sciences.</p>
+        </article>
+        <article class="edu">
+          <p class="meta">2014 – 2015</p>
+          <h3>Computer Science Coursework — Loyola University Chicago</h3>
         </article>
       </section>
+      <section class="section">
+        <div class="section-head">
+          <h2>Awards &amp; honors</h2>
+        </div>
+        <ul class="awards">
+          <li><span class="year">2025</span><span>John G. &amp; Barbara C. Peters Scholarship for Outstanding Public Service — NIU</span></li>
+          <li><span class="year">2025</span><span>Roy G. Campbell “Best Damn Reporter” Award and Jim Killam Mentor Award, Northern Star</span></li>
+          <li><span class="year">2024</span><span>ICPA News Story of the Year — Honorable Mention</span></li>
+          <li><span class="year">2023</span><span>ICCJA Reporter of the Year — 1st Place, across 15 Illinois community colleges</span></li>
+          <li><span class="year">2022</span><span>ICCJA Honorable Mentions for News Story of the Year and Sports Game Story</span></li>
+          <li><span class="year">2021</span><span>Academic Excellence Award in Political Science and Library Research Symposium Honorable Mention, College of DuPage</span></li>
+        </ul>
+      </section>
+    </div>
 
-      <!-- ADDITIONAL EXPERIENCE -->
-      <section>
-        <h2>Additional experience</h2>
-        <ul class="plain">
+    <!-- LEADERSHIP -->
+    <section class="section section--rows" id="leadership">
+      <div class="section-head">
+        <h2>Leadership &amp; other experience</h2>
+      </div>
+      <article class="row">
+        <p class="when">2011 – 2019</p>
+        <div class="body">
+          <div class="role">
+            <h3>Regional Program Director (Volunteer)</h3>
+            <p class="org"><strong>MGSOSA Midwest &amp; St. George Church</strong> · Senior Coordinator, MGSOSA Chicago (2012–2014). Trustee, St. George Jacobite Syrian Orthodox Church (2013–2014).</p>
+          </div>
+          <ul>
+            <li>Planned 27+ events across seven states and five or more churches. Coordinated 20+ volunteers for programs including residential conferences for up to 130 attendees at three sites.</li>
+            <li>Managed $75,000–$100,000 in cumulative budgets. Built registration, double-entry accounting and forecasting tools to track actual costs per attendee across five pricing tiers.</li>
+            <li>Organized charity events for a youth organization of 100+ participants and supervised volunteers at a fundraising concert.</li>
+          </ul>
+        </div>
+      </article>
+      <details class="more more--earlier">
+        <summary>Earlier roles in training, delivery, retail and legal support (8)</summary>
+        <ul>
           <li><strong>Personal Trainer — Evolve Fitness and Training</strong>, DeKalb, IL · Oct 2023 – Jul 2025. Led one to three group classes weekly and coached members on exercise form.</li>
           <li><strong>Independent Contractor — Amazon Flex</strong>, West Chicago and surrounding suburbs, IL · Jun 2021 – Present. Delivered over 5,000 packages while maintaining a “Fantastic” driver rating.</li>
           <li><strong>Fulfillment Center Associate — Amazon</strong>, Aurora, IL · Aug 2017 – May 2018. Met or exceeded monthly picking goals, handled time-sensitive orders and suggested safety and process improvements.</li>
@@ -240,62 +430,20 @@
           <li><strong>Cashier — Sears</strong>, Schaumburg, IL · Nov 2010 – Nov 2011. Provided customer service and supervised and trained new associates on technical issues.</li>
           <li><strong>Cashier — Menards</strong>, Glendale Heights, IL · May – Jul 2010. Processed purchases, assisted customers and balanced daily reports.</li>
         </ul>
-      </section>
+      </details>
+    </section>
 
-      <!-- LEADERSHIP -->
-      <section>
-        <h2>Leadership &amp; volunteer service</h2>
-        <article class="entry">
-          <div class="entry-head"><h3>Regional Program Director (Volunteer) — MGSOSA Midwest &amp; St. George Church</h3><span class="when">2011 – 2019</span></div>
-          <p class="sub">Senior Coordinator, MGSOSA Chicago (2012–2014). Trustee, St. George Jacobite Syrian Orthodox Church (2013–2014).</p>
-          <ul>
-            <li>Planned 27+ events across seven states and five or more churches. Coordinated 20+ volunteers for programs including residential conferences for up to 130 attendees at three sites.</li>
-            <li>Managed $75,000–$100,000 in cumulative budgets. Built registration, double-entry accounting and forecasting tools to track actual costs per attendee across five pricing tiers.</li>
-            <li>Organized charity events for a youth organization of 100+ participants and supervised volunteers at a fundraising concert.</li>
-          </ul>
-        </article>
-      </section>
-
-      <!-- AWARDS -->
-      <section>
-        <h2>Awards &amp; honors</h2>
-        <ul class="plain">
-          <li>John G. &amp; Barbara C. Peters Scholarship for Outstanding Public Service — NIU (2025)</li>
-          <li>Roy G. Campbell “Best Damn Reporter” Award and Jim Killam Mentor Award, Northern Star (2025)</li>
-          <li>ICPA News Story of the Year — Honorable Mention (2024)</li>
-          <li>ICCJA Reporter of the Year — 1st Place, across 15 Illinois community colleges (2023)</li>
-          <li>ICCJA Honorable Mentions for News Story of the Year and Sports Game Story (2022)</li>
-          <li>Academic Excellence Award in Political Science and Library Research Symposium Honorable Mention, College of DuPage (2021)</li>
-        </ul>
-      </section>
-
-      <!-- EDUCATION -->
-      <section>
-        <h2>Education</h2>
-        <article class="entry">
-          <div class="entry-head"><h3>B.S. Political Science (Honors) — Northern Illinois University</h3><span class="when">May 2025</span></div>
-          <p class="sub">Associate University Honors · Mortar Board Honor Society. DeKalb, IL.</p>
-          <p>Quantitative coursework included Computational Methods in Statistics, Econometrics and Lab, Rational Decision Making, Political Analysis and Discrete Mathematics. Applied R and Python to maximum likelihood estimation, Monte Carlo simulation, bootstrapping, kernel density estimation and parallel computing. Studied instrumental variables, robust standard errors, Bayesian inference and experimental design.</p>
-        </article>
-        <article class="entry">
-          <div class="entry-head"><h3>A.A. Liberal Arts (Honors) — College of DuPage</h3><span class="when">May 2023</span></div>
-          <p class="sub">Python Proficiency Coding Certificate with Honors (Dec 2022). Glen Ellyn, IL.</p>
-          <p>Coursework included advanced Python, programming logic, information systems and statistics for the social and behavioral sciences.</p>
-        </article>
-        <article class="entry">
-          <div class="entry-head"><h3>Computer Science Coursework — Loyola University Chicago</h3><span class="when">2014 – 2015</span></div>
-        </article>
-      </section>
-
-      <p class="print-note">To save a copy, print this page or save it as a PDF from your browser.</p>
-
-    </div>
   </main>
 
   <!-- FOOTER -->
   <footer class="site-footer">
     <div class="wrap">
-      <a href="mailto:devin@oommen.org">devin@oommen.org</a> · © 2026 Devin Oommen
+      <p>© 2026 Devin Oommen</p>
+      <ul>
+        <li><a href="mailto:devin@oommen.org">devin@oommen.org</a></li>
+        <li><a href="https://github.com/doommen3">github.com/doommen3</a></li>
+        <li><a href="https://devinoommen.com/">devinoommen.com</a></li>
+      </ul>
     </div>
   </footer>
 
